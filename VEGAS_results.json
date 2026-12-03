@@ -1,0 +1,10 @@
+{
+  "calls": 29049,
+  "integral": 16776.892607512833,
+  "se": 47.89515141567745,
+  "bound": 48530.42518671883,
+  "accepted_events": 10000,
+  "training_calls": 40000,
+  "total_calls": 69049,
+  "seed": 143
+}
